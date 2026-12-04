@@ -2,7 +2,7 @@
 
 Third-party themes for [Jaade](https://jaade.app) 0.47.1 or later. Each one shows off a
 different part of what a theme can do; copy the closest one to start your own. The authoring
-guide is [docs/themes.md](../docs/themes.md).
+guide is [docs/themes.md](../docs/themes.md) ([简体中文](../docs/themes.zh-CN.md)).
 
 | Theme                   | Base  | Demonstrates                                                                               |
 | ----------------------- | ----- | ------------------------------------------------------------------------------------------ |

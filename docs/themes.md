@@ -1,5 +1,7 @@
 # Making a Jaade theme
 
+English | [简体中文](themes.zh-CN.md)
+
 Jaade (0.47.1 or later) loads third-party themes from `~/.jaade/themes/`. A theme is a folder,
 usually a git repo, holding a `theme.json` manifest, an optional `theme.css`, and any fonts or
 icons it uses. It shows up in Settings → Appearance → **Installed themes** and in the sidebar

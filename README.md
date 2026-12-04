@@ -139,6 +139,7 @@ restart.
 
 - [Example themes](themes/): Latte, Dusk, Forest, Neon Grid and Blueprint, with install steps
 - [Making a theme](docs/themes.md): the `theme.json` fields, tokens, hook classes and limits
+  ([简体中文](docs/themes.zh-CN.md))
 
 ## Supported agents & models
 
@@ -152,7 +153,7 @@ Jaade works with **Claude Code** and **Codex**, with experimental support for
 - Changelog: <https://jaade.app/changelog>
 - Releases: <https://github.com/jaadehq/jaade-public/releases>
 - Issues: <https://github.com/jaadehq/jaade-public/issues>
-- Themes: [examples](themes/) and [authoring guide](docs/themes.md)
+- Themes: [examples](themes/) and [authoring guide](docs/themes.md) ([简体中文](docs/themes.zh-CN.md))
 
 ## Feedback & issues
 
