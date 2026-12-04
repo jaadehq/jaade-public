@@ -1,0 +1,225 @@
+/* Blueprint — an engineering-drawing Jaade theme.
+ *
+ * Jaade wraps this file in
+ *   @scope ([data-theme='user:blueprint']) to ([data-theme]) { … }
+ * so `:scope` is the themed element (the window root, or a Settings preview
+ * tile) and every other selector only matches inside it. Relative url()s
+ * resolve against this folder. See docs/themes.md in jaade-public.
+ *
+ * Shows: a bundled font (declared in theme.json "fonts"; no @font-face here),
+ * type scale and density, square corners with hard shadows, and swapped
+ * lucide icons. */
+
+:scope {
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+
+  --bp-paper: #163a6b;
+  --bp-sheet: #1a4278;
+  --bp-raised: #1f4b86;
+  --bp-ink: #ffffff;
+  --bp-ink-soft: rgba(255, 255, 255, 0.72);
+  --bp-line: rgba(255, 255, 255, 0.34);
+  --bp-grid: rgba(255, 255, 255, 0.07);
+
+  /* Type: the bundled IBM Plex Mono for the whole UI */
+  --font-sans: 'Blueprint Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  --terminal-workbench-ui: var(--font-sans);
+  --text-micro: 10px;
+  --text-caption: 11px;
+  --text-label: 12px;
+  --text-body: 13px;
+  --text-body-lg: 14px;
+  --text-title: 15px;
+  --spacing: 0.26rem;
+
+  /* Surfaces */
+  --bg-primary: var(--bp-paper);
+  --bg-secondary: var(--bp-sheet);
+  --bg-tertiary: var(--bp-raised);
+  --border-subtle: var(--bp-line);
+  --hover-bg: #245192;
+  --sidebar-hover-bg: #245192;
+  --active-bg: #2d5ea3;
+  --text-main: var(--bp-ink);
+  --text-muted: #a9c1e3;
+  --sidebar-nav-text: #e8f0ff;
+  --md-link: #ffe08a;
+
+  --accent: #ffffff;
+  --accent-muted: #d6e4f7;
+  --accent-subtle: rgba(255, 255, 255, 0.14);
+  --gradient-accent: #ffffff;
+
+  --shell-bg: var(--bp-paper);
+  --glass-bg: var(--bp-sheet);
+  --glass-border: var(--bp-line);
+  --panel-bg: var(--bp-sheet);
+  --panel-bg-strong: var(--bp-sheet);
+  --panel-bg-glass: var(--bp-sheet);
+  --panel-border: var(--bp-line);
+  --panel-border-strong: rgba(255, 255, 255, 0.6);
+  --panel-hover: #245192;
+  --gradient-surface: var(--bp-sheet);
+  --gradient-titlebar: var(--bp-paper);
+
+  --status-danger: #ff8c7a;
+  --status-danger-fg: #ffb0a3;
+  --status-warning: #ffe08a;
+  --status-warning-fg: #fff0b8;
+  --status-success: #9be8b4;
+  --status-success-fg: #c0f2cf;
+  --status-info: #8cc4ff;
+  --status-info-fg: #b8daff;
+
+  /* Shape and elevation: drafting-table square, offset ink shadows */
+  --radius-inner: 0;
+  --radius-element: 0;
+  --radius-container: 0;
+  --radius-surface: 0;
+  --shadow-xs: none;
+  --shadow-sm: 2px 2px 0 rgba(6, 22, 46, 0.7);
+  --shadow-md: 3px 3px 0 rgba(6, 22, 46, 0.7);
+  --shadow-lg: 5px 5px 0 rgba(6, 22, 46, 0.7);
+  --shadow-xl: 7px 7px 0 rgba(6, 22, 46, 0.7);
+
+  --focus-ring-color: #ffe08a;
+  --focus-ring-width: 1px;
+}
+
+::selection {
+  background: #ffffff;
+  color: var(--bp-paper);
+}
+
+/* Title bar: drafting grid paper, minor and major lines. */
+.ui-titlebar {
+  background-color: var(--bp-paper);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(var(--bp-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bp-grid) 1px, transparent 1px);
+  background-size:
+    40px 40px,
+    40px 40px,
+    8px 8px,
+    8px 8px;
+  border-bottom: 1px solid var(--bp-ink);
+}
+
+/* Tabs read like drawing labels. */
+.ui-tab {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.ui-tab[data-active] {
+  color: var(--bp-ink);
+  font-weight: 700;
+}
+
+[data-tab-bar] {
+  background: var(--bp-ink);
+}
+
+/* Floating surfaces: a sheet with a solid ink frame and a dashed inner rule. */
+:is(.ui-menu, .ui-popover, .ui-dialog) {
+  background: var(--bp-sheet);
+  border: 1px solid var(--bp-ink);
+  outline: 1px dashed rgba(255, 255, 255, 0.28);
+  outline-offset: -4px;
+  box-shadow: 5px 5px 0 rgba(6, 22, 46, 0.7);
+}
+
+.ui-dialog-header {
+  border-bottom: 1px dashed var(--bp-line);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.ui-tooltip {
+  background: var(--bp-ink);
+  color: var(--bp-paper);
+  border-radius: 0;
+}
+
+.accent-gradient-button {
+  background: var(--bp-ink);
+  color: var(--bp-paper);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.chrome-button:hover {
+  outline: 1px dashed var(--bp-line);
+}
+
+/* Icons: thinner, square strokes everywhere ... */
+svg.lucide {
+  stroke-width: 1.5;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+/* ... and the theme's own drawings for a few common ones. Each drawing is a
+ * mask over currentColor, so it still follows the text color. */
+:is(
+    svg.lucide-folder,
+    svg.lucide-folder-closed,
+    svg.lucide-folder-open,
+    svg.lucide-file,
+    svg.lucide-file-text,
+    svg.lucide-file-code,
+    svg.lucide-git-branch,
+    svg.lucide-terminal,
+    svg.lucide-square-terminal,
+    svg.lucide-search,
+    svg.lucide-settings,
+    svg.lucide-cog
+  )
+  > * {
+  display: none;
+}
+
+:is(
+  svg.lucide-folder,
+  svg.lucide-folder-closed,
+  svg.lucide-folder-open,
+  svg.lucide-file,
+  svg.lucide-file-text,
+  svg.lucide-file-code,
+  svg.lucide-git-branch,
+  svg.lucide-terminal,
+  svg.lucide-square-terminal,
+  svg.lucide-search,
+  svg.lucide-settings,
+  svg.lucide-cog
+) {
+  background: currentColor;
+  -webkit-mask: var(--bp-icon) center / contain no-repeat;
+  mask: var(--bp-icon) center / contain no-repeat;
+}
+
+:is(svg.lucide-folder, svg.lucide-folder-closed) {
+  --bp-icon: url('icons/folder.svg');
+}
+svg.lucide-folder-open {
+  --bp-icon: url('icons/folder-open.svg');
+}
+:is(svg.lucide-file, svg.lucide-file-text, svg.lucide-file-code) {
+  --bp-icon: url('icons/file.svg');
+}
+svg.lucide-git-branch {
+  --bp-icon: url('icons/git-branch.svg');
+}
+:is(svg.lucide-terminal, svg.lucide-square-terminal) {
+  --bp-icon: url('icons/terminal.svg');
+}
+svg.lucide-search {
+  --bp-icon: url('icons/search.svg');
+}
+:is(svg.lucide-settings, svg.lucide-cog) {
+  --bp-icon: url('icons/settings.svg');
+}

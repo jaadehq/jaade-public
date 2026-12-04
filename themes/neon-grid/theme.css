@@ -1,0 +1,134 @@
+/* Neon Grid — a synthwave Jaade theme.
+ *
+ * Jaade wraps this file in
+ *   @scope ([data-theme='user:neon-grid']) to ([data-theme]) { … }
+ * so `:scope` is the themed element (the window root, or a Settings preview
+ * tile) and every other selector only matches inside it.
+ * See docs/themes.md in jaade-public.
+ *
+ * Shows: glow shadows and focus ring, a grid drawn with gradients (no image
+ * files), and restyled chrome through the hook classes. */
+
+:scope {
+  color-scheme: dark;
+
+  --neon-night: #0d0a1a;
+  --neon-deep: #151029;
+  --neon-raised: #1d1638;
+  --neon-line: #2a1f4d;
+  --neon-magenta: #ff3fb4;
+  --neon-cyan: #2de2e6;
+
+  /* Surfaces */
+  --bg-primary: var(--neon-night);
+  --bg-secondary: var(--neon-deep);
+  --bg-tertiary: var(--neon-raised);
+  --border-subtle: var(--neon-line);
+  --hover-bg: #221a42;
+  --sidebar-hover-bg: #221a42;
+  --active-bg: #2e1d55;
+  --text-main: #ece6ff;
+  --text-muted: #9d90c8;
+  --sidebar-nav-text: #d4caf5;
+  --md-link: var(--neon-cyan);
+
+  --accent: var(--neon-magenta);
+  --accent-muted: #e0359e;
+  --accent-subtle: rgba(255, 63, 180, 0.16);
+  --gradient-accent: linear-gradient(90deg, #ff3fb4, #b78cff 50%, #2de2e6);
+
+  --shell-bg: var(--neon-night);
+  --glass-bg: rgba(21, 16, 41, 0.84);
+  --glass-border: var(--neon-line);
+  --panel-bg: var(--neon-deep);
+  --panel-bg-strong: var(--neon-deep);
+  --panel-bg-glass: rgba(21, 16, 41, 0.84);
+  --panel-border: var(--neon-line);
+  --panel-border-strong: #3d2d6e;
+  --panel-hover: #221a42;
+  --gradient-surface: linear-gradient(180deg, #171130, #120d24);
+  --gradient-titlebar: linear-gradient(180deg, #151029, #0d0a1a);
+
+  --status-danger: #ff3f6e;
+  --status-danger-fg: #ff7096;
+  --status-warning: #ffd23f;
+  --status-warning-fg: #ffe27a;
+  --status-success: #3dffb0;
+  --status-success-fg: #7dffcb;
+  --status-info: #2de2e6;
+  --status-info-fg: #7ef0f2;
+
+  /* Elevation: colored glow instead of drop shadows */
+  --shadow-xs: none;
+  --shadow-sm: 0 0 0 1px rgba(255, 63, 180, 0.12), 0 2px 6px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 0 0 1px rgba(255, 63, 180, 0.18), 0 6px 18px rgba(255, 63, 180, 0.12);
+  --shadow-lg: 0 0 0 1px rgba(45, 226, 230, 0.2), 0 10px 32px rgba(45, 226, 230, 0.14);
+  --shadow-xl: 0 0 0 1px rgba(45, 226, 230, 0.24), 0 16px 48px rgba(255, 63, 180, 0.2);
+
+  --focus-ring-color: var(--neon-cyan);
+  --focus-ring-width: 2px;
+
+  --radius-inner: 4px;
+  --radius-element: 6px;
+  --radius-container: 8px;
+  --radius-surface: 10px;
+}
+
+::selection {
+  background: #3b1d5e;
+  color: #ffffff;
+}
+
+/* Title bar: a flat synthwave grid, drawn with two gradients. */
+.ui-titlebar {
+  background-color: var(--neon-night);
+  background-image:
+    linear-gradient(rgba(255, 63, 180, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 226, 230, 0.1) 1px, transparent 1px);
+  background-size: 18px 18px;
+  border-bottom: 1px solid var(--neon-magenta);
+  box-shadow: 0 1px 12px rgba(255, 63, 180, 0.35);
+}
+
+/* Tabs: the active tab glows cyan. */
+.ui-tab[data-active] {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 8px rgba(45, 226, 230, 0.6);
+}
+
+[data-tab-bar] {
+  background: var(--neon-cyan);
+  box-shadow: 0 0 8px var(--neon-cyan);
+}
+
+/* Floating surfaces get a thin neon edge. */
+:is(.ui-menu, .ui-popover, .ui-dialog) {
+  background: rgba(21, 16, 41, 0.96);
+  border: 1px solid rgba(255, 63, 180, 0.45);
+  box-shadow:
+    0 0 0 1px rgba(255, 63, 180, 0.15),
+    0 0 24px rgba(255, 63, 180, 0.22),
+    0 18px 48px rgba(0, 0, 0, 0.6);
+}
+
+.ui-dialog-header {
+  border-bottom: 1px solid var(--neon-line);
+}
+
+.ui-tooltip {
+  background: #000000;
+  color: var(--neon-cyan);
+  border: 1px solid var(--neon-cyan);
+  box-shadow: 0 0 10px rgba(45, 226, 230, 0.4);
+}
+
+.accent-gradient-button {
+  background: var(--gradient-accent);
+  color: #0d0a1a;
+  font-weight: 600;
+  box-shadow: 0 0 14px rgba(255, 63, 180, 0.45);
+}
+
+.accent-gradient-button:hover {
+  box-shadow: 0 0 20px rgba(45, 226, 230, 0.55);
+}

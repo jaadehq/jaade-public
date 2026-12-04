@@ -1,0 +1,65 @@
+/* Latte — a minimal Jaade theme: tokens only, no chrome rules.
+ *
+ * Jaade wraps this file in
+ *   @scope ([data-theme='user:latte']) to ([data-theme]) { … }
+ * so `:scope` is the themed element (the window root, or a Settings preview
+ * tile). See docs/themes.md in jaade-public.
+ *
+ * theme.json sets "lockAccent": false, so this file leaves --accent and the
+ * other accent tokens alone: the accent picker in Settings keeps working, and
+ * "orange" is only the default when the picker is on Auto. */
+
+:scope {
+  color-scheme: light;
+
+  /* Surfaces: cream, oat, latte foam */
+  --bg-primary: #faf6ef;
+  --bg-secondary: #f4ede2;
+  --bg-tertiary: #ebe1d2;
+  --border-subtle: #e2d6c5;
+  --hover-bg: #efe5d6;
+  --sidebar-hover-bg: #efe5d6;
+  --active-bg: #e6d8c4;
+
+  /* Text: espresso and milk coffee */
+  --text-main: #3b2f27;
+  --text-muted: #7d6b5d;
+  --sidebar-nav-text: #4d3e33;
+  --md-link: #8a5a3b;
+
+  --shell-bg: #faf6ef;
+  --glass-bg: rgba(250, 246, 239, 0.86);
+  --glass-border: #e2d6c5;
+  --panel-bg: #fdfaf4;
+  --panel-bg-strong: #fdfaf4;
+  --panel-bg-glass: rgba(253, 250, 244, 0.88);
+  --panel-border: #e6dccd;
+  --panel-border-strong: #d6c6b1;
+  --panel-hover: #f3eadc;
+  --gradient-surface: linear-gradient(180deg, #fdfaf4, #f6efe3);
+  --gradient-titlebar: linear-gradient(180deg, #faf6ef, #f4ede2);
+
+  --status-danger: #c4452f;
+  --status-danger-fg: #a23825;
+  --status-warning: #c98a1b;
+  --status-warning-fg: #8c5e0c;
+  --status-success: #5b8a3c;
+  --status-success-fg: #46702c;
+  --status-info: #4a76a8;
+  --status-info-fg: #3a5f8a;
+
+  /* Shape and elevation: round corners, soft brown shadows */
+  --radius-inner: 8px;
+  --radius-element: 10px;
+  --radius-container: 14px;
+  --radius-surface: 18px;
+  --shadow-xs: 0 1px 1px rgba(80, 50, 20, 0.05);
+  --shadow-sm: 0 1px 3px rgba(80, 50, 20, 0.08);
+  --shadow-md: 0 4px 12px rgba(80, 50, 20, 0.08);
+  --shadow-lg: 0 10px 28px rgba(80, 50, 20, 0.1);
+  --shadow-xl: 0 18px 44px rgba(80, 50, 20, 0.14);
+}
+
+::selection {
+  background: #ead9c2;
+}

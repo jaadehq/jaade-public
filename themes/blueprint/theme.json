@@ -1,0 +1,75 @@
+{
+  "name": "Blueprint",
+  "description": "Engineering drawing: blueprint blue, white ink, square corners, IBM Plex Mono and hand-drawn icons.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "homepage": "https://github.com/jaadehq/jaade-public/tree/main/themes/blueprint",
+  "base": "dark",
+  "accent": "blue",
+  "lockAccent": true,
+  "fonts": [
+    {
+      "family": "Blueprint Mono",
+      "src": "fonts/IBMPlexMono-Regular.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Blueprint Mono",
+      "src": "fonts/IBMPlexMono-Medium.woff2",
+      "weight": "500"
+    },
+    {
+      "family": "Blueprint Mono",
+      "src": "fonts/IBMPlexMono-Bold.woff2",
+      "weight": "700"
+    }
+  ],
+  "codeFont": "\"Blueprint Mono\", \"IBM Plex Mono\", ui-monospace, monospace",
+  "windowBackground": "#163a6b",
+  "swatch": ["#163a6b", "#ffffff"],
+  "terminal": {
+    "background": "#123259",
+    "foreground": "#e8f0ff",
+    "cursor": "#ffffff",
+    "selectionBackground": "#2f5c96",
+    "selectionForeground": "#ffffff",
+    "black": "#0e2747",
+    "red": "#ff8c7a",
+    "green": "#9be8b4",
+    "yellow": "#ffe08a",
+    "blue": "#8cc4ff",
+    "magenta": "#d4b0ff",
+    "cyan": "#8ef0f0",
+    "white": "#e8f0ff",
+    "brightBlack": "#6b8bb8",
+    "brightRed": "#ffb0a3",
+    "brightGreen": "#c0f2cf",
+    "brightYellow": "#fff0b8",
+    "brightBlue": "#b8daff",
+    "brightMagenta": "#e6d1ff",
+    "brightCyan": "#bff7f7",
+    "brightWhite": "#ffffff"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#123259",
+      "fg": "#e8f0ff",
+      "muted": "#6b8bb8",
+      "border": "#3f6ba3",
+      "widgetBg": "#163a6b",
+      "selection": "#2f5c96",
+      "lineHighlight": "#1a427880"
+    },
+    "syntax": {
+      "keyword": "#ffffff",
+      "control": "#ffffff",
+      "type": "#8ef0f0",
+      "func": "#ffe08a",
+      "string": "#9be8b4",
+      "number": "#ffb0a3",
+      "comment": "#7f9fcc",
+      "key": "#b8daff",
+      "constant": "#d4b0ff"
+    }
+  }
+}

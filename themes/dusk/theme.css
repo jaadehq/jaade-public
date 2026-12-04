@@ -1,0 +1,108 @@
+/* Dusk — an example third-party theme for Jaade.
+ *
+ * The app wraps this file in
+ *   @scope ([data-theme='user:dusk']) to ([data-theme]) { … }
+ * so `:scope` is the themed element (the window root, or a Settings preview
+ * tile) and every other selector only matches inside it. Relative url()s
+ * resolve against this folder. See docs/themes.md in jaade-public. */
+
+:scope {
+  color-scheme: dark;
+
+  --dusk-sky: #1b1530;
+  --dusk-panel: #241c40;
+  --dusk-raised: #2e2450;
+  --dusk-line: #3a2f5c;
+  --dusk-amber: #ffb454;
+  --dusk-violet: #a98bff;
+
+  /* Type and density */
+  --font-sans: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --terminal-workbench-ui: var(--font-sans);
+  --spacing: 0.26rem;
+
+  /* Surfaces */
+  --bg-primary: var(--dusk-sky);
+  --bg-secondary: var(--dusk-panel);
+  --bg-tertiary: var(--dusk-raised);
+  --border-subtle: var(--dusk-line);
+  --text-main: #e8e0f5;
+  --text-muted: #a69cc4;
+  --sidebar-nav-text: #d6cdee;
+  --hover-bg: #31285a;
+  --sidebar-hover-bg: #31285a;
+  --active-bg: #3d3170;
+  --accent: var(--dusk-violet);
+  --accent-muted: #8f73e6;
+  --accent-subtle: rgba(169, 139, 255, 0.18);
+  --md-link: var(--dusk-amber);
+
+  --glass-bg: rgba(36, 28, 64, 0.82);
+  --glass-border: var(--dusk-line);
+  --shell-bg: var(--dusk-sky);
+  --panel-bg: var(--dusk-panel);
+  --panel-bg-strong: var(--dusk-panel);
+  --panel-bg-glass: rgba(36, 28, 64, 0.82);
+  --panel-border: var(--dusk-line);
+  --panel-border-strong: #4a3d74;
+  --panel-hover: #31285a;
+  --gradient-surface: linear-gradient(180deg, #2a2148, #221a3d);
+  --gradient-titlebar: linear-gradient(180deg, #241c40, #1b1530);
+  --gradient-accent: linear-gradient(135deg, #a98bff, #ff8fa6);
+
+  --status-danger: #ff6b8b;
+  --status-danger-fg: #ff8fa6;
+  --status-warning: #ffb454;
+  --status-warning-fg: #ffcb85;
+  --status-success: #8bd5a0;
+  --status-success-fg: #a8e6b8;
+  --status-info: #8aa8ff;
+  --status-info-fg: #a9c0ff;
+
+  --focus-ring-color: var(--dusk-amber);
+
+  /* Shape */
+  --radius-inner: 6px;
+  --radius-element: 8px;
+  --radius-container: 12px;
+  --radius-surface: 14px;
+}
+
+::selection {
+  background: #4a3b78;
+}
+
+/* Chrome hook classes: see docs/themes.md in jaade-public for the full list. */
+.ui-titlebar {
+  background: linear-gradient(90deg, #1b1530, #2a1f4a 60%, #3a2350);
+  border-bottom: 1px solid var(--dusk-line);
+}
+
+.ui-tab[data-active] {
+  color: var(--dusk-amber);
+}
+
+[data-tab-bar] {
+  background: var(--dusk-amber);
+}
+
+:is(.ui-menu, .ui-popover) {
+  background: var(--dusk-panel);
+  border: 1px solid var(--dusk-line);
+  box-shadow: 0 12px 32px rgba(8, 4, 20, 0.55);
+}
+
+.accent-gradient-button {
+  background: var(--gradient-accent);
+  color: #1b1530;
+}
+
+/* Swap a lucide icon for the theme's own drawing (a currentColor mask). */
+svg.lucide-folder > * {
+  display: none;
+}
+svg.lucide-folder {
+  -webkit-mask: url('icons/folder.svg') center / contain no-repeat;
+  mask: url('icons/folder.svg') center / contain no-repeat;
+  background: currentColor;
+}

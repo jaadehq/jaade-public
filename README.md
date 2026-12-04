@@ -130,6 +130,16 @@ pending permission prompts surfaced inline.
   <img alt="Session Overview react-flow graph timeline of an agent run" src="docs/images/session-overview-dark.webp">
 </picture>
 
+### Themes
+
+Beyond the built-in color and full themes, Jaade (0.47.1+) loads third-party themes from
+`~/.jaade/themes/`: a folder with a `theme.json` and some CSS that can change colors, fonts,
+spacing, corners, icons, the code editor and the terminal. Installed themes apply live, with no
+restart.
+
+- [Example themes](themes/): Latte, Dusk, Forest, Neon Grid and Blueprint, with install steps
+- [Making a theme](docs/themes.md): the `theme.json` fields, tokens, hook classes and limits
+
 ## Supported agents & models
 
 Jaade works with **Claude Code** and **Codex**, with experimental support for
@@ -142,6 +152,7 @@ Jaade works with **Claude Code** and **Codex**, with experimental support for
 - Changelog: <https://jaade.app/changelog>
 - Releases: <https://github.com/jaadehq/jaade-public/releases>
 - Issues: <https://github.com/jaadehq/jaade-public/issues>
+- Themes: [examples](themes/) and [authoring guide](docs/themes.md)
 
 ## Feedback & issues
 

@@ -1,0 +1,24 @@
+{
+  "name": "Latte",
+  "description": "Warm cream and coffee light theme with soft shadows and round corners. Follows your accent color.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "homepage": "https://github.com/jaadehq/jaade-public/tree/main/themes/latte",
+  "base": "light",
+  "accent": "orange",
+  "lockAccent": false,
+  "windowBackground": "#faf6ef",
+  "swatch": ["#faf6ef", "#8a5a3b"],
+  "terminal": "solarized-light",
+  "editor": {
+    "surface": {
+      "bg": "#fdfaf4",
+      "fg": "#3b2f27",
+      "muted": "#a8988a",
+      "border": "#e6dccd",
+      "widgetBg": "#f6efe3",
+      "selection": "#ead9c2",
+      "lineHighlight": "#f3eadc80"
+    }
+  }
+}

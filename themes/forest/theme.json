@@ -1,0 +1,59 @@
+{
+  "name": "Forest",
+  "description": "Calm moss and pine after dark. Compact spacing and a smaller type scale.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "homepage": "https://github.com/jaadehq/jaade-public/tree/main/themes/forest",
+  "base": "dark",
+  "accent": "pine",
+  "lockAccent": true,
+  "windowBackground": "#141a16",
+  "swatch": ["#141a16", "#7fb58a"],
+  "terminal": {
+    "background": "#141a16",
+    "foreground": "#d8e0d2",
+    "cursor": "#a8d5a2",
+    "selectionBackground": "#2f4234",
+    "selectionForeground": "#ffffff",
+    "black": "#1e2620",
+    "red": "#d98a7e",
+    "green": "#8fbf86",
+    "yellow": "#d6c07a",
+    "blue": "#7fa7b5",
+    "magenta": "#b59ab5",
+    "cyan": "#86b8a8",
+    "white": "#d8e0d2",
+    "brightBlack": "#5b6b5e",
+    "brightRed": "#e8a598",
+    "brightGreen": "#a8d5a2",
+    "brightYellow": "#e6d398",
+    "brightBlue": "#9cc0cc",
+    "brightMagenta": "#cbb3cb",
+    "brightCyan": "#a3cfc1",
+    "brightWhite": "#f0f4ec"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#141a16",
+      "fg": "#d8e0d2",
+      "muted": "#5b6b5e",
+      "border": "#28332b",
+      "widgetBg": "#1a221d",
+      "selection": "#2f4234",
+      "lineHighlight": "#1e262080"
+    },
+    "syntax": {
+      "keyword": "#d98a7e",
+      "control": "#d98a7e",
+      "type": "#86b8a8",
+      "func": "#d6c07a",
+      "parameter": "#e6b37a",
+      "string": "#a8d5a2",
+      "number": "#cbb3cb",
+      "comment": "#66786a",
+      "key": "#9cc0cc",
+      "tag": "#8fbf86",
+      "heading": "#a8d5a2"
+    }
+  }
+}

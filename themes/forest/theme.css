@@ -1,0 +1,88 @@
+/* Forest — a calm, compact dark Jaade theme.
+ *
+ * Jaade wraps this file in
+ *   @scope ([data-theme='user:forest']) to ([data-theme]) { … }
+ * so `:scope` is the themed element (the window root, or a Settings preview
+ * tile) and every other selector only matches inside it.
+ * See docs/themes.md in jaade-public.
+ *
+ * Shows: density (--spacing) and a smaller type scale, so more fits on screen,
+ * plus muted status colors and a locked "pine" accent. */
+
+:scope {
+  color-scheme: dark;
+
+  --forest-night: #141a16;
+  --forest-floor: #1a221d;
+  --forest-moss: #212b24;
+  --forest-line: #28332b;
+  --forest-pine: #7fb58a;
+
+  /* Density and type: tighter than the default */
+  --spacing: 0.225rem;
+  --text-micro: 10px;
+  --text-caption: 11px;
+  --text-label: 12px;
+  --text-body: 13px;
+  --text-body-lg: 14px;
+  --text-title: 15px;
+
+  /* Surfaces */
+  --bg-primary: var(--forest-night);
+  --bg-secondary: var(--forest-floor);
+  --bg-tertiary: var(--forest-moss);
+  --border-subtle: var(--forest-line);
+  --hover-bg: #25302a;
+  --sidebar-hover-bg: #25302a;
+  --active-bg: #2c3a31;
+  --text-main: #d8e0d2;
+  --text-muted: #8e9c8f;
+  --sidebar-nav-text: #c3ccbe;
+  --md-link: #a8d5a2;
+
+  --accent: var(--forest-pine);
+  --accent-muted: #6a9c74;
+  --accent-subtle: rgba(127, 181, 138, 0.16);
+  --gradient-accent: linear-gradient(135deg, #7fb58a, #86b8a8);
+
+  --shell-bg: var(--forest-night);
+  --glass-bg: rgba(26, 34, 29, 0.88);
+  --glass-border: var(--forest-line);
+  --panel-bg: var(--forest-floor);
+  --panel-bg-strong: var(--forest-floor);
+  --panel-bg-glass: rgba(26, 34, 29, 0.88);
+  --panel-border: var(--forest-line);
+  --panel-border-strong: #364539;
+  --panel-hover: #25302a;
+  --gradient-surface: linear-gradient(180deg, #1c241f, #18201b);
+  --gradient-titlebar: linear-gradient(180deg, #1a221d, #141a16);
+
+  /* Status: muted, earthy versions of red / amber / green / blue */
+  --status-danger: #c9776b;
+  --status-danger-fg: #e8a598;
+  --status-warning: #c9a95e;
+  --status-warning-fg: #e6d398;
+  --status-success: #7fb58a;
+  --status-success-fg: #a8d5a2;
+  --status-info: #7fa7b5;
+  --status-info-fg: #9cc0cc;
+
+  --focus-ring-color: #a8d5a2;
+
+  --radius-inner: 4px;
+  --radius-element: 5px;
+  --radius-container: 7px;
+  --radius-surface: 9px;
+}
+
+::selection {
+  background: #2f4234;
+}
+
+[data-tab-bar] {
+  background: var(--forest-pine);
+}
+
+.accent-gradient-button {
+  color: #141a16;
+}

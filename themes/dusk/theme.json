@@ -1,0 +1,53 @@
+{
+  "name": "Dusk",
+  "description": "Violet evening sky, warm amber highlights and soft rounded panels.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "base": "dark",
+  "accent": "purple",
+  "lockAccent": true,
+  "codeFont": "\"JetBrains Mono\", \"SF Mono\", ui-monospace, monospace",
+  "windowBackground": "#1b1530",
+  "swatch": ["#1b1530", "#ffb454"],
+  "terminal": {
+    "background": "#1b1530",
+    "foreground": "#e8e0f5",
+    "cursor": "#ffb454",
+    "selectionBackground": "#4a3b78",
+    "selectionForeground": "#ffffff",
+    "black": "#2a2145",
+    "red": "#ff6b8b",
+    "green": "#8bd5a0",
+    "yellow": "#ffb454",
+    "blue": "#8aa8ff",
+    "magenta": "#c79bff",
+    "cyan": "#7fd8e0",
+    "white": "#e8e0f5",
+    "brightBlack": "#6e6390",
+    "brightRed": "#ff8fa6",
+    "brightGreen": "#a8e6b8",
+    "brightYellow": "#ffcb85",
+    "brightBlue": "#a9c0ff",
+    "brightMagenta": "#dab8ff",
+    "brightCyan": "#a3e8ee",
+    "brightWhite": "#ffffff"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#1b1530",
+      "fg": "#e8e0f5",
+      "muted": "#6e6390",
+      "border": "#3a2f5c",
+      "widgetBg": "#241c40",
+      "selection": "#4a3b78",
+      "lineHighlight": "#2a214580"
+    },
+    "syntax": {
+      "keyword": "#ff8fa6",
+      "func": "#ffb454",
+      "string": "#8bd5a0",
+      "type": "#7fd8e0",
+      "comment": "#6e6390"
+    }
+  }
+}
