@@ -1,0 +1,244 @@
+/* Manga Ink — an example Jaade theme.
+ *
+ * Black ink on paper: screentone dot fills, speech-bubble tooltips, comic
+ * panel dialogs with hard offset shadows and a speed-line wallpaper
+ * (theme.json → "wallpaper"). Wrapped by the app in
+ *   @scope ([data-theme='user:manga']) to ([data-theme]) { … }
+ * See docs/themes-authoring.md. */
+
+:scope {
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+
+  --mg-ink: #111111;
+  --mg-paper: #fbfaf6;
+  --mg-sheet: #f1efe8;
+  --mg-grey: #55524a;
+  /* Screentone: ink dots on a 45° grid. */
+  --mg-tone: radial-gradient(rgba(17, 17, 17, 0.22) 1px, transparent 1.3px) 0 0 / 6px 6px;
+  --mg-tone-dense: radial-gradient(rgba(17, 17, 17, 0.4) 1.2px, transparent 1.5px) 0 0 / 5px 5px;
+
+  --font-sans:
+    'Comic Neue', 'Hiragino Maru Gothic ProN', 'PingFang SC', 'Chalkboard SE', sans-serif;
+  --mg-display: 'Bangers', 'Impact', 'Hiragino Sans', sans-serif;
+  --terminal-workbench-ui: var(--font-sans);
+  --text-label: 13px;
+  --text-body: 14px;
+  --text-body-lg: 15px;
+  --spacing: 0.27rem;
+
+  /* Surfaces */
+  --bg-primary: var(--mg-paper);
+  --bg-secondary: var(--mg-sheet);
+  --bg-tertiary: #e6e3d9;
+  --border-subtle: var(--mg-ink);
+  --text-main: var(--mg-ink);
+  --text-muted: var(--mg-grey);
+  --sidebar-nav-text: var(--mg-ink);
+  --hover-bg: #ebe8de;
+  --sidebar-hover-bg: #ebe8de;
+  --active-bg: #dedbd0;
+  --accent: var(--mg-ink);
+  --accent-muted: #333333;
+  --accent-subtle: rgba(17, 17, 17, 0.1);
+  --md-link: var(--mg-ink);
+
+  --glass-bg: var(--mg-paper);
+  --glass-border: var(--mg-ink);
+  --shell-bg: var(--mg-paper);
+  --panel-bg: var(--mg-paper);
+  --panel-bg-strong: var(--mg-paper);
+  --panel-bg-glass: var(--mg-paper);
+  --panel-border: var(--mg-ink);
+  --panel-border-strong: var(--mg-ink);
+  --panel-hover: #ebe8de;
+  --gradient-surface: var(--mg-tone), var(--mg-sheet);
+  --gradient-titlebar: var(--mg-paper);
+  --gradient-accent: var(--mg-ink);
+
+  --shadow-xs: none;
+  --shadow-sm: 2px 2px 0 var(--mg-ink);
+  --shadow-md: 4px 4px 0 var(--mg-ink);
+  --shadow-lg: 6px 6px 0 var(--mg-ink);
+  --shadow-xl: 8px 8px 0 var(--mg-ink);
+
+  --status-danger: #c0281f;
+  --status-danger-fg: #a3211a;
+  --status-warning: #b07d00;
+  --status-warning-fg: #7a5c00;
+  --status-success: #2e6b3a;
+  --status-success-fg: #245a2f;
+  --status-info: #2a4a8a;
+  --status-info-fg: #213b70;
+
+  --focus-ring-color: var(--mg-ink);
+  --focus-ring-width: 2px;
+
+  --radius-inner: 2px;
+  --radius-element: 4px;
+  --radius-container: 6px;
+  --radius-surface: 8px;
+
+  --scrollbar-size: 10px;
+  --scrollbar-thumb: var(--mg-ink);
+  --scrollbar-thumb-hover: var(--mg-grey);
+  --scrollbar-thumb-radius: 0;
+  --scrollbar-thumb-border: 2px solid transparent;
+}
+
+::selection {
+  background: var(--mg-ink);
+  color: var(--mg-paper);
+}
+
+/* Title bar: a screentone strip with a heavy ink rule. */
+.ui-titlebar {
+  background: var(--mg-tone), var(--mg-paper);
+  border-bottom: 3px solid var(--mg-ink);
+}
+
+.ui-tab {
+  font-weight: 700;
+}
+
+.ui-tab[data-active] {
+  background: var(--mg-paper);
+  box-shadow:
+    inset 2px 0 0 var(--mg-ink),
+    inset -2px 0 0 var(--mg-ink),
+    inset 0 2px 0 var(--mg-ink);
+}
+
+[data-tab-bar] {
+  background: var(--mg-ink);
+  height: 3px;
+}
+
+/* Buttons: ink outlines with a hard drop; pressing knocks the drop away. */
+.chrome-button {
+  background: #ffffff;
+  border: 2px solid var(--mg-ink);
+  box-shadow: 2px 2px 0 var(--mg-ink);
+  color: var(--mg-ink);
+  font-weight: 700;
+}
+
+.chrome-button:active,
+.accent-gradient-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.accent-gradient-button {
+  background: var(--mg-ink);
+  color: var(--mg-paper);
+  border: 2px solid var(--mg-ink);
+  box-shadow: 2px 2px 0 var(--mg-grey);
+  font-weight: 700;
+}
+
+/* Menus and popovers: speech bubbles. */
+:is(.ui-menu, .ui-popover) {
+  background: #ffffff;
+  border: 2.5px solid var(--mg-ink);
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 var(--mg-ink);
+}
+
+.ui-menu :is([role^='menuitem'], [role='option']):is([data-highlighted], [data-state='open']),
+.ui-menu :is([role^='menuitem'], [role='option']):hover {
+  background: var(--mg-tone-dense), #ffffff;
+  color: var(--mg-ink);
+  font-weight: 700;
+}
+
+/* Tooltips: a bubble with a tail pointing at its trigger. */
+.ui-tooltip {
+  overflow: visible;
+  background: #ffffff;
+  border: 2px solid var(--mg-ink);
+  border-radius: 14px;
+  color: var(--mg-ink);
+  box-shadow: 2px 2px 0 var(--mg-ink);
+  backdrop-filter: none;
+  font-weight: 700;
+}
+
+.ui-tooltip[data-side]::after {
+  content: '';
+  position: absolute;
+  left: 18px;
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
+  border: 2px solid var(--mg-ink);
+  border-top: none;
+  border-left: none;
+}
+
+.ui-tooltip[data-side='top']::after {
+  bottom: -7px;
+  transform: rotate(45deg);
+}
+
+.ui-tooltip[data-side='bottom']::after {
+  top: -7px;
+  transform: rotate(-135deg);
+}
+
+.ui-tooltip:not([data-side='top'], [data-side='bottom'])::after {
+  display: none;
+}
+
+/* Dialogs: a comic panel. */
+.ui-dialog {
+  border: 3px solid var(--mg-ink);
+  border-radius: 2px;
+  box-shadow: 8px 8px 0 var(--mg-ink);
+}
+
+.ui-dialog-header {
+  background: var(--mg-tone), var(--mg-paper);
+  border-bottom: 3px solid var(--mg-ink);
+}
+
+.ui-dialog-header h2,
+.sv-h h2 {
+  font-family: var(--mg-display);
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+}
+
+/* Chat composer: a big speech bubble. */
+.command-bar-panel {
+  background: #ffffff;
+  border: 2.5px solid var(--mg-ink);
+  box-shadow: 4px 4px 0 var(--mg-ink);
+}
+
+/* Selected rows: screentone. */
+:is([aria-current='page'], [aria-current='true'], [role='treeitem'][aria-selected='true']):not(
+  [role='tab'],
+  .ui-tab
+) {
+  background: var(--mg-tone-dense), var(--active-bg);
+  font-weight: 700;
+}
+
+/* Empty-state desktop without the wallpaper: a speed-line burst. */
+:scope:not([data-wallpaper]) .ui-desktop {
+  background:
+    repeating-conic-gradient(
+      from 0deg at 70% 40%,
+      rgba(17, 17, 17, 0.12) 0deg 0.8deg,
+      transparent 0.8deg 5deg
+    ),
+    var(--mg-paper);
+}
+
+/* Settings group boxes: panel frames. */
+.sv-main .sv-content .sv-g {
+  border: 2px solid var(--mg-ink);
+  box-shadow: 3px 3px 0 var(--mg-ink);
+}

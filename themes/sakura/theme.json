@@ -1,0 +1,87 @@
+{
+  "name": "Sakura Kawaii",
+  "description": "Pastel pink and lavender, bubbly rounded panels, sticker buttons and a falling-petal wallpaper.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "base": "light",
+  "accent": "pink",
+  "lockAccent": true,
+  "codeFont": "\"JetBrains Mono Sakura\", \"SF Mono\", ui-monospace, monospace",
+  "fonts": [
+    {
+      "family": "M PLUS Rounded 1c",
+      "src": "fonts/m-plus-rounded-1c-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "M PLUS Rounded 1c",
+      "src": "fonts/m-plus-rounded-1c-latin-700.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Mochiy Pop One",
+      "src": "fonts/mochiy-pop-one-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "JetBrains Mono Sakura",
+      "src": "fonts/jetbrains-mono-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "JetBrains Mono Sakura",
+      "src": "fonts/jetbrains-mono-latin-700.woff2",
+      "weight": "700"
+    }
+  ],
+  "windowBackground": "#fff0f5",
+  "swatch": ["#ffd6e5", "#ff5c9a"],
+  "wallpaper": "wallpaper.svg",
+  "wallpaperTint": 82,
+  "terminal": {
+    "background": "#fff7fa",
+    "foreground": "#5a3550",
+    "cursor": "#ff5c9a",
+    "selectionBackground": "#ffd0e2",
+    "selectionForeground": "#5a3550",
+    "black": "#5a3550",
+    "red": "#e0446f",
+    "green": "#3f9a6b",
+    "yellow": "#b9851b",
+    "blue": "#5b7fe0",
+    "magenta": "#c8509e",
+    "cyan": "#2f9aa8",
+    "white": "#e9dbe3",
+    "brightBlack": "#9a6f8a",
+    "brightRed": "#ff6b93",
+    "brightGreen": "#58b886",
+    "brightYellow": "#d6a030",
+    "brightBlue": "#7f9cf0",
+    "brightMagenta": "#e477bd",
+    "brightCyan": "#4fb8c4",
+    "brightWhite": "#ffffff"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#fff7fa",
+      "fg": "#5a3550",
+      "muted": "#c79ab4",
+      "border": "#f3c6d8",
+      "widgetBg": "#ffeef4",
+      "selection": "#ffd0e2",
+      "lineHighlight": "#ffe8f0"
+    },
+    "syntax": {
+      "keyword": "#d63d7d",
+      "control": "#d63d7d",
+      "type": "#7a5bd6",
+      "func": "#2f86c0",
+      "string": "#3f9a6b",
+      "number": "#c46a1f",
+      "comment": "#b897aa",
+      "constant": "#c46a1f",
+      "tag": "#d63d7d",
+      "key": "#7a5bd6"
+    }
+  }
+}

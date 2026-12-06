@@ -1,0 +1,82 @@
+{
+  "name": "Neon Night",
+  "description": "A rainy cyber city at night: indigo panels, magenta and cyan neon glows, HUD frames and a skyline wallpaper.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "base": "dark",
+  "accent": "purple",
+  "lockAccent": true,
+  "codeFont": "\"Share Tech Mono Neon\", \"SF Mono\", ui-monospace, monospace",
+  "fonts": [
+    {
+      "family": "Rajdhani",
+      "src": "fonts/rajdhani-latin-500.woff2",
+      "weight": "500"
+    },
+    {
+      "family": "Rajdhani",
+      "src": "fonts/rajdhani-latin-700.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Orbitron",
+      "src": "fonts/orbitron-latin-700.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Share Tech Mono Neon",
+      "src": "fonts/share-tech-mono-latin-400.woff2",
+      "weight": "400"
+    }
+  ],
+  "windowBackground": "#0d0b1e",
+  "swatch": ["#0d0b1e", "#ff2e97"],
+  "wallpaper": "wallpaper.svg",
+  "wallpaperTint": 74,
+  "terminal": {
+    "background": "#0b0a1c",
+    "foreground": "#e9e6ff",
+    "cursor": "#22e4ff",
+    "selectionBackground": "#3a2466",
+    "selectionForeground": "#ffffff",
+    "black": "#1d1842",
+    "red": "#ff3d6e",
+    "green": "#3dffb0",
+    "yellow": "#ffd166",
+    "blue": "#5c8cff",
+    "magenta": "#ff2e97",
+    "cyan": "#22e4ff",
+    "white": "#d8d3ff",
+    "brightBlack": "#5a4f94",
+    "brightRed": "#ff6b90",
+    "brightGreen": "#7affc8",
+    "brightYellow": "#ffe08f",
+    "brightBlue": "#8aaeff",
+    "brightMagenta": "#ff6bb8",
+    "brightCyan": "#7af0ff",
+    "brightWhite": "#ffffff"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#0b0a1c",
+      "fg": "#e9e6ff",
+      "muted": "#5a4f94",
+      "border": "#2d2260",
+      "widgetBg": "#151133",
+      "selection": "#3a2466",
+      "lineHighlight": "#16123a"
+    },
+    "syntax": {
+      "keyword": "#ff2e97",
+      "control": "#ff2e97",
+      "type": "#22e4ff",
+      "func": "#ffd166",
+      "string": "#3dffb0",
+      "number": "#b46bff",
+      "comment": "#6a5fa8",
+      "constant": "#b46bff",
+      "tag": "#ff2e97",
+      "key": "#22e4ff"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+/* Visual Novel — an example Jaade theme.
+ *
+ * Translucent navy text boxes over a summer rooftop sky (theme.json →
+ * "wallpaper"): the chat composer is the dialog box with a name tag and a ▼
+ * next-line marker, menus read like story choices and chat text is set in a
+ * serif. Wrapped by the app in
+ *   @scope ([data-theme='user:visual-novel']) to ([data-theme]) { … }
+ * See docs/themes-authoring.md. */
+
+:scope {
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+
+  --vn-navy: #142440;
+  --vn-panel: #1a2d50;
+  --vn-raised: #223a63;
+  --vn-line: #35507e;
+  --vn-sky: #7cc4ff;
+  --vn-pink: #ff8fb8;
+  --vn-box: linear-gradient(180deg, rgba(20, 36, 64, 0.9), rgba(10, 20, 40, 0.95));
+
+  --font-sans: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'PingFang SC', system-ui, sans-serif;
+  --vn-serif: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Songti SC', 'Times New Roman', serif;
+  --terminal-workbench-ui: var(--font-sans);
+  --text-label: 13px;
+  --text-body: 14px;
+  --text-body-lg: 15px;
+  --spacing: 0.27rem;
+
+  /* Surfaces */
+  --bg-primary: var(--vn-navy);
+  --bg-secondary: var(--vn-panel);
+  --bg-tertiary: var(--vn-raised);
+  --border-subtle: var(--vn-line);
+  --text-main: #f4f7ff;
+  --text-muted: #b3c2df;
+  --sidebar-nav-text: #dce6ff;
+  --hover-bg: #23406e;
+  --sidebar-hover-bg: #23406e;
+  --active-bg: #2c4d84;
+  --accent: var(--vn-sky);
+  --accent-muted: #a6d8ff;
+  --accent-subtle: rgba(124, 196, 255, 0.18);
+  --md-link: var(--vn-sky);
+
+  --glass-bg: rgba(20, 36, 64, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.25);
+  --shell-bg: linear-gradient(180deg, #2f8fff, #8fd0ff 60%, #e2f4ff);
+  --panel-bg: var(--vn-panel);
+  --panel-bg-strong: var(--vn-panel);
+  --panel-bg-glass: rgba(20, 36, 64, 0.9);
+  --panel-border: var(--vn-line);
+  --panel-border-strong: #4d6a9c;
+  --panel-hover: #23406e;
+  --gradient-surface: linear-gradient(180deg, #17294a, #122140);
+  --gradient-titlebar: linear-gradient(180deg, rgba(12, 22, 42, 0.92), rgba(12, 22, 42, 0.75));
+  --gradient-accent: linear-gradient(180deg, #a6d8ff, #5aaef0);
+
+  --shadow-sm: 0 2px 6px rgba(4, 10, 24, 0.35);
+  --shadow-md: 0 8px 20px rgba(4, 10, 24, 0.45);
+  --shadow-lg: 0 14px 34px rgba(4, 10, 24, 0.5);
+  --shadow-xl: 0 20px 48px rgba(4, 10, 24, 0.55);
+
+  --status-danger: #ff7a8f;
+  --status-danger-fg: #ff9aab;
+  --status-warning: #ffd98a;
+  --status-warning-fg: #ffe7b0;
+  --status-success: #8fe0a8;
+  --status-success-fg: #aef0c2;
+  --status-info: var(--vn-sky);
+  --status-info-fg: #a6d8ff;
+
+  --focus-ring-color: var(--vn-pink);
+  --focus-ring-width: 2px;
+
+  --radius-inner: 6px;
+  --radius-element: 10px;
+  --radius-container: 14px;
+  --radius-surface: 16px;
+
+  --scrollbar-size: 9px;
+  --scrollbar-thumb: rgba(255, 255, 255, 0.3);
+  --scrollbar-thumb-hover: var(--vn-pink);
+  --scrollbar-thumb-radius: 10px;
+  --scrollbar-thumb-border: 2px solid transparent;
+}
+
+::selection {
+  background: rgba(255, 143, 184, 0.45);
+  color: #ffffff;
+}
+
+/* Title bar: the quick menu strip along the top of a VN screen. */
+.ui-titlebar {
+  background: var(--gradient-titlebar);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.ui-titlebar button {
+  letter-spacing: 0.04em;
+}
+
+.ui-tab[data-active] {
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(255, 143, 184, 0.6);
+}
+
+[data-tab-bar] {
+  background: var(--vn-pink);
+  border-radius: 999px;
+}
+
+/* Story text: serif, with a soft shadow so it reads over the scenery. */
+.session-chat-content {
+  font-family: var(--vn-serif);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.session-chat-content :is(pre, code, kbd, textarea, input, .command-bar-panel) {
+  text-shadow: none;
+}
+
+/* The chat composer is the dialog box: a white frame, a pink outer ring, a
+   name tag on the top edge and a ▼ "next line" marker. */
+.command-bar-panel {
+  overflow: visible;
+  background: var(--vn-box);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 0 0 4px rgba(255, 143, 184, 0.5),
+    0 12px 32px rgba(0, 0, 0, 0.4);
+  font-family: var(--font-sans);
+}
+
+.command-bar-panel::before {
+  content: 'YOU';
+  position: absolute;
+  top: -15px;
+  left: 22px;
+  padding: 2px 14px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  background: linear-gradient(180deg, #ffb3cf, var(--vn-pink));
+  color: #3a1830;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  pointer-events: none;
+}
+
+.command-bar-panel::after {
+  content: '▼';
+  position: absolute;
+  right: 18px;
+  bottom: -11px;
+  font-size: 11px;
+  color: var(--vn-pink);
+  text-shadow: 0 0 6px rgba(255, 143, 184, 0.9);
+  pointer-events: none;
+}
+
+/* Buttons. */
+.chrome-button {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  color: #ffffff;
+}
+
+.chrome-button:hover {
+  background: rgba(255, 143, 184, 0.2);
+  border-color: var(--vn-pink);
+}
+
+.accent-gradient-button {
+  background: var(--gradient-accent);
+  color: #0e2140;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* Menus: story choices, a glowing pill around the highlighted option. */
+:is(.ui-menu, .ui-popover) {
+  background: rgba(14, 26, 50, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 14px;
+  box-shadow:
+    0 0 0 3px rgba(255, 143, 184, 0.25),
+    0 14px 34px rgba(0, 0, 0, 0.5);
+}
+
+.ui-menu :is([role^='menuitem'], [role='option']):is([data-highlighted], [data-state='open']),
+.ui-menu :is([role^='menuitem'], [role='option']):hover {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 143, 184, 0.35) 30%,
+    rgba(255, 143, 184, 0.35) 70%,
+    transparent
+  );
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  color: #ffffff;
+}
+
+.ui-tooltip {
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--vn-navy);
+  border: none;
+  border-radius: 8px;
+  backdrop-filter: none;
+}
+
+/* Dialogs: a framed text box, title in the serif. */
+.ui-dialog {
+  background: var(--vn-box);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 0 0 4px rgba(255, 143, 184, 0.4),
+    0 20px 50px rgba(0, 0, 0, 0.55);
+}
+
+.ui-dialog-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.ui-dialog-header h2,
+.sv-h h2 {
+  font-family: var(--vn-serif);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* Selected rows: a pink marker like the current choice. */
+:is([aria-current='page'], [aria-current='true'], [role='treeitem'][aria-selected='true']):not(
+  [role='tab'],
+  .ui-tab
+) {
+  box-shadow: inset 3px 0 0 var(--vn-pink);
+}
+
+.sv-main .sv-content .sv-g {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+}

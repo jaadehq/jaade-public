@@ -1,0 +1,87 @@
+{
+  "name": "Visual Novel",
+  "description": "Translucent navy text boxes over a summer rooftop sky: a dialog-box composer, choice-style menus and serif story text.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "base": "dark",
+  "accent": "blue",
+  "lockAccent": true,
+  "codeFont": "\"Source Code Pro VN\", \"SF Mono\", ui-monospace, monospace",
+  "fonts": [
+    {
+      "family": "Zen Maru Gothic",
+      "src": "fonts/zen-maru-gothic-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Zen Maru Gothic",
+      "src": "fonts/zen-maru-gothic-latin-700.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Shippori Mincho",
+      "src": "fonts/shippori-mincho-latin-600.woff2",
+      "weight": "600"
+    },
+    {
+      "family": "Source Code Pro VN",
+      "src": "fonts/source-code-pro-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Source Code Pro VN",
+      "src": "fonts/source-code-pro-latin-600.woff2",
+      "weight": "600"
+    }
+  ],
+  "windowBackground": "#142440",
+  "swatch": ["#8fd0ff", "#ff8fb8"],
+  "wallpaper": "wallpaper.svg",
+  "wallpaperTint": 72,
+  "terminal": {
+    "background": "#101d36",
+    "foreground": "#f4f7ff",
+    "cursor": "#ff8fb8",
+    "selectionBackground": "#2c4d84",
+    "selectionForeground": "#ffffff",
+    "black": "#1a2d50",
+    "red": "#ff7a8f",
+    "green": "#8fe0a8",
+    "yellow": "#ffd98a",
+    "blue": "#7cc4ff",
+    "magenta": "#ff8fb8",
+    "cyan": "#7fe3e8",
+    "white": "#dce6ff",
+    "brightBlack": "#5d76a3",
+    "brightRed": "#ff9aab",
+    "brightGreen": "#aef0c2",
+    "brightYellow": "#ffe7b0",
+    "brightBlue": "#a6d8ff",
+    "brightMagenta": "#ffb3cf",
+    "brightCyan": "#a8f0f2",
+    "brightWhite": "#ffffff"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#101d36",
+      "fg": "#f4f7ff",
+      "muted": "#5d76a3",
+      "border": "#35507e",
+      "widgetBg": "#1a2d50",
+      "selection": "#2c4d84",
+      "lineHighlight": "#16284a"
+    },
+    "syntax": {
+      "keyword": "#ff8fb8",
+      "control": "#ff8fb8",
+      "type": "#7fe3e8",
+      "func": "#7cc4ff",
+      "string": "#ffd98a",
+      "number": "#c3a6ff",
+      "comment": "#6f88b5",
+      "constant": "#c3a6ff",
+      "tag": "#ff8fb8",
+      "key": "#7fe3e8"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+/* Sakura Kawaii — an example Jaade theme.
+ *
+ * Pastel pink and lavender, bubbly rounded panels, sticker-style buttons and
+ * a falling-petal wallpaper (theme.json → "wallpaper"). Wrapped by the app in
+ *   @scope ([data-theme='user:sakura']) to ([data-theme]) { … }
+ * so `:scope` is the themed element. See docs/themes-authoring.md. */
+
+:scope {
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+
+  --sk-cream: #fff7fa;
+  --sk-blush: #ffeef4;
+  --sk-pink: #ffd6e5;
+  --sk-rose: #ff5c9a;
+  --sk-rose-deep: #d63d7d;
+  --sk-lilac: #e6dcff;
+  --sk-plum: #5a3550;
+  --sk-line: #f3c6d8;
+  --sk-sticker: #f4b3cb;
+
+  /* Type: rounded Latin, then the rounded Japanese face macOS ships. */
+  --font-sans:
+    'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', 'PingFang SC', 'Avenir Next', system-ui,
+    sans-serif;
+  --sk-display: 'Mochiy Pop One', 'Hiragino Maru Gothic ProN', 'PingFang SC', sans-serif;
+  --terminal-workbench-ui: var(--font-sans);
+  --text-label: 13px;
+  --text-body: 14px;
+  --spacing: 0.27rem;
+
+  /* Surfaces */
+  --bg-primary: var(--sk-cream);
+  --bg-secondary: var(--sk-blush);
+  --bg-tertiary: #ffe1ec;
+  --border-subtle: var(--sk-line);
+  --text-main: var(--sk-plum);
+  --text-muted: #94687f;
+  --sidebar-nav-text: #6b4060;
+  --hover-bg: #ffe3ee;
+  --sidebar-hover-bg: #ffe3ee;
+  --active-bg: #ffd0e2;
+  --accent: var(--sk-rose);
+  --accent-muted: #ff85b3;
+  --accent-subtle: rgba(255, 92, 154, 0.16);
+  --md-link: var(--sk-rose-deep);
+
+  --glass-bg: rgba(255, 240, 246, 0.86);
+  --glass-border: var(--sk-line);
+  --shell-bg: linear-gradient(180deg, #ffe9f2, #f4eeff);
+  --panel-bg: var(--sk-cream);
+  --panel-bg-strong: var(--sk-cream);
+  --panel-bg-glass: rgba(255, 247, 250, 0.9);
+  --panel-border: var(--sk-line);
+  --panel-border-strong: var(--sk-sticker);
+  --panel-hover: #ffe3ee;
+  --gradient-surface: linear-gradient(180deg, #fff0f6, #f6efff);
+  --gradient-titlebar: linear-gradient(90deg, var(--sk-pink), var(--sk-lilac));
+  --gradient-accent: linear-gradient(180deg, #ff8fb8, var(--sk-rose));
+
+  --shadow-xs: 0 1px 2px rgba(214, 61, 125, 0.08);
+  --shadow-sm: 0 2px 6px rgba(214, 61, 125, 0.1);
+  --shadow-md: 0 6px 16px rgba(214, 61, 125, 0.14);
+  --shadow-lg: 0 10px 28px rgba(214, 61, 125, 0.18);
+  --shadow-xl: 0 16px 40px rgba(214, 61, 125, 0.22);
+
+  --status-danger: #e0446f;
+  --status-danger-fg: #c22d58;
+  --status-warning: #e8a33a;
+  --status-warning-fg: #9a6410;
+  --status-success: #3f9a6b;
+  --status-success-fg: #2e7b53;
+  --status-info: #5b7fe0;
+  --status-info-fg: #3f63c4;
+
+  --focus-ring-color: var(--sk-rose);
+  --focus-ring-width: 2px;
+
+  --radius-inner: 8px;
+  --radius-element: 12px;
+  --radius-container: 16px;
+  --radius-surface: 20px;
+
+  /* Scrollbar (scoped hover rules never match; the app reads these tokens). */
+  --scrollbar-size: 10px;
+  --scrollbar-thumb: #ffc4d8;
+  --scrollbar-thumb-hover: var(--sk-rose);
+  --scrollbar-thumb-radius: 10px;
+  --scrollbar-thumb-border: 2px solid transparent;
+}
+
+::selection {
+  background: #ffc4d8;
+  color: var(--sk-plum);
+}
+
+/* Title bar: polka dots on a pink-to-lilac ribbon. */
+.ui-titlebar {
+  background:
+    radial-gradient(rgba(255, 255, 255, 0.7) 1.5px, transparent 1.8px) 0 0 / 14px 14px,
+    var(--gradient-titlebar);
+  border-bottom: 2px dashed #ffffff;
+}
+
+/* Tabs: rounded tops; the active one is a white card with a heart. */
+.ui-tab {
+  border-radius: 14px 14px 0 0;
+}
+
+.ui-tab[data-active] {
+  background: #ffffff;
+  color: var(--sk-rose-deep);
+  box-shadow: 0 -2px 0 var(--sk-sticker) inset;
+}
+
+.ui-tab[data-active]::before {
+  content: '♡';
+  margin-right: 4px;
+  color: var(--sk-rose);
+}
+
+[data-tab-bar] {
+  background: var(--sk-rose);
+  border-radius: 999px;
+}
+
+/* Sticker buttons: a pill with a solid drop that presses down. */
+.chrome-button {
+  background: #ffffff;
+  border: 2px solid var(--sk-sticker);
+  border-radius: 999px;
+  box-shadow: 0 3px 0 var(--sk-sticker);
+  color: var(--sk-plum);
+  transition:
+    transform 80ms ease,
+    box-shadow 80ms ease;
+}
+
+.chrome-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--sk-sticker);
+}
+
+.accent-gradient-button {
+  background: var(--gradient-accent);
+  color: #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 3px 0 var(--sk-rose-deep);
+  text-shadow: 0 1px 0 rgba(214, 61, 125, 0.45);
+}
+
+.accent-gradient-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--sk-rose-deep);
+}
+
+/* Menus and popovers: white cards with a pink rim. */
+:is(.ui-menu, .ui-popover) {
+  background: #ffffff;
+  border: 2px solid var(--sk-line);
+  border-radius: 16px;
+  box-shadow: 0 10px 26px rgba(214, 61, 125, 0.18);
+}
+
+.ui-menu :is([role^='menuitem'], [role='option']):is([data-highlighted], [data-state='open']),
+.ui-menu :is([role^='menuitem'], [role='option']):hover {
+  background: var(--sk-pink);
+  color: var(--sk-plum);
+  border-radius: 999px;
+}
+
+.ui-tooltip {
+  background: var(--sk-plum);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  backdrop-filter: none;
+}
+
+/* Dialogs: a rounded card with a stitched header and a flower before the title. */
+.ui-dialog {
+  border: 3px solid #ffc4d8;
+  border-radius: 22px;
+  box-shadow:
+    0 0 0 6px rgba(255, 214, 229, 0.6),
+    0 18px 44px rgba(214, 61, 125, 0.25);
+}
+
+.ui-dialog-header {
+  border-bottom: 2px dashed var(--sk-line);
+}
+
+.ui-dialog-header h2 {
+  font-family: var(--sk-display);
+  font-weight: 400;
+  color: var(--sk-rose-deep);
+}
+
+.ui-dialog-header h2::before {
+  content: '✿ ';
+  color: var(--sk-rose);
+}
+
+/* Chat composer: a bubbly card. */
+.command-bar-panel {
+  border: 2px solid #ffc4d8;
+  border-radius: 24px;
+  box-shadow: 0 4px 0 var(--sk-pink);
+}
+
+/* Settings: stitched group boxes and display-font headings. */
+.sv-main .sv-content .sv-g {
+  border: 2px dashed var(--sk-line);
+  border-radius: 18px;
+}
+
+.sv-h h2 {
+  font-family: var(--sk-display);
+  font-weight: 400;
+  color: var(--sk-rose-deep);
+}
+
+/* Selected rows: a soft pink pill. */
+:is([aria-current='page'], [aria-current='true'], [role='treeitem'][aria-selected='true']):not(
+  [role='tab'],
+  .ui-tab
+) {
+  border-radius: 999px;
+}

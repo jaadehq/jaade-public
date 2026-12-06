@@ -1,0 +1,87 @@
+{
+  "name": "Manga Ink",
+  "description": "Black ink on paper: screentone fills, speech-bubble tooltips, comic-panel dialogs and a speed-line wallpaper.",
+  "author": "Jaade",
+  "version": "1.0.0",
+  "base": "light",
+  "accent": "default",
+  "lockAccent": true,
+  "codeFont": "\"IBM Plex Mono Manga\", \"SF Mono\", ui-monospace, monospace",
+  "fonts": [
+    {
+      "family": "Comic Neue",
+      "src": "fonts/comic-neue-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Comic Neue",
+      "src": "fonts/comic-neue-latin-700.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Bangers",
+      "src": "fonts/bangers-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "IBM Plex Mono Manga",
+      "src": "fonts/ibm-plex-mono-latin-400.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "IBM Plex Mono Manga",
+      "src": "fonts/ibm-plex-mono-latin-700.woff2",
+      "weight": "700"
+    }
+  ],
+  "windowBackground": "#fbfaf6",
+  "swatch": ["#fbfaf6", "#111111"],
+  "wallpaper": "wallpaper.svg",
+  "wallpaperTint": 90,
+  "terminal": {
+    "background": "#fbfaf6",
+    "foreground": "#111111",
+    "cursor": "#111111",
+    "selectionBackground": "#111111",
+    "selectionForeground": "#fbfaf6",
+    "black": "#111111",
+    "red": "#b3261e",
+    "green": "#2e6b3a",
+    "yellow": "#7a5c00",
+    "blue": "#2a4a8a",
+    "magenta": "#7a2e6e",
+    "cyan": "#1f6470",
+    "white": "#d9d6cc",
+    "brightBlack": "#55524a",
+    "brightRed": "#d13a30",
+    "brightGreen": "#3f8a4e",
+    "brightYellow": "#96720a",
+    "brightBlue": "#3a5fae",
+    "brightMagenta": "#9a3d8b",
+    "brightCyan": "#2b7f8c",
+    "brightWhite": "#ffffff"
+  },
+  "editor": {
+    "surface": {
+      "bg": "#fbfaf6",
+      "fg": "#111111",
+      "muted": "#9a968a",
+      "border": "#111111",
+      "widgetBg": "#f1efe8",
+      "selection": "#d9d6cc",
+      "lineHighlight": "#f1efe8"
+    },
+    "syntax": {
+      "keyword": "#111111",
+      "control": "#111111",
+      "type": "#333333",
+      "func": "#111111",
+      "string": "#55524a",
+      "number": "#333333",
+      "comment": "#9a968a",
+      "constant": "#333333",
+      "tag": "#111111",
+      "key": "#333333"
+    }
+  }
+}
