@@ -82,7 +82,7 @@ Jaade 会在每个文件夹中查找 `theme.json`，找不到时再查找它的�
 | `terminal`                         |      | “Match app” 终端配色：一个内置预设 id（见下文），或完整的调色板：`background`、`foreground`、`cursor`、`selectionBackground`、`selectionForeground` 以及 16 种 ANSI 颜色（`black` … `brightWhite`），均为 `#hex`。 |
 | `editor.surface`                   |      | 代码编辑器颜色，七项都必须提供：`bg`、`fg`、`muted`（行号）、`border`、`widgetBg`、`selection`、`lineHighlight`，格式为 `#rrggbb` 或 `#rrggbbaa`。没有 `editor` 时编辑器使用默认的浅色或深色主题。                 |
 | `editor.syntax`                    |      | 覆盖 `base` 的语法高亮颜色，格式为 `#rrggbb`（见下文）。未列出的键保持默认。                                                                                                                                       |
-| `wallpaper`                        |      | 窗口壁纸：主题文件夹内 `.png`、`.jpg`、`.jpeg`、`.webp`、`.svg` 或 `.gif` 图片的相对路径。它显示在整个窗口背后，各面板变为半透明（见[壁纸](#壁纸)）。需要高于 0.48.0 的 Jaade 版本。                               |
+| `wallpaper`                        |      | 窗口壁纸：主题文件夹内 `.png`、`.jpg`、`.jpeg`、`.webp`、`.svg` 或 `.gif` 图片的相对路径。它显示在整个窗口背后，各面板变为半透明（见[壁纸](#壁纸)）。需要 Jaade 0.48.1 及以上版本。                                |
 | `wallpaperTint`                    |      | 面板盖在壁纸上的不透明度，40–95（百分比），默认 80。图案较花时调高，文字更易读。                                                                                                                                   |
 
 **终端预设：**`default-dark`、`default-light`、`linen`、`dracula`、`gruvbox-dark`、`nord`、`monokai`、
@@ -222,7 +222,7 @@ svg.lucide-folder {
 
 在 `@scope` 中，Chromium 不会匹配滚动条部件上的 `:hover` 或 `:active`，所以 `theme.css` 中的
 `::-webkit-scrollbar-thumb:hover` 规则不会生效。请改为在 `:scope` 上设置下面这些变量，应用自身的
-滚动条规则会读取它们（需要高于 0.48.0 的 Jaade 版本）：
+滚动条规则会读取它们（需要 Jaade 0.48.1 及以上版本）：
 
 | 变量                                                   | 默认值                                                                    |
 | ------------------------------------------------------ | ------------------------------------------------------------------------- |
@@ -242,7 +242,7 @@ svg.lucide-folder {
 
 ## 壁纸
 
-在 `theme.json` 中设置 `wallpaper`，即可在整个主窗口背后显示一张图片（需要高于 0.48.0 的 Jaade 版本；
+在 `theme.json` 中设置 `wallpaper`，即可在整个主窗口背后显示一张图片（需要 Jaade 0.48.1 及以上版本；
 旧版本会正常加载主题，只是没有壁纸）：
 
 ```json
@@ -302,7 +302,7 @@ git clone https://github.com/you/jaade-theme-dusk ~/.jaade/themes/dusk
 | 字体或图片无法加载                  | 路径在文件夹之外、扩展名不受支持，或使用了远程 URL。                                     |
 | 强调色选择器被禁用                  | `lockAccent` 为 `true`（默认值）。将其设为 `false`，并从 `theme.css` 中删除 `--accent`。 |
 | 编辑器或终端仍使用默认字体          | **在编辑器和终端中使用主题字体**已关闭，或没有设置 `codeFont`。                          |
-| 窗口背后没有壁纸                    | Jaade 版本为 0.48.0 或更早，用户在**窗口壁纸**中选择了“无”，或图片加载失败。             |
+| 窗口背后没有壁纸                    | Jaade 版本低于 0.48.1，用户在**窗口壁纸**中选择了“无”，或图片加载失败。                  |
 | 滚动条的 `:hover` 规则不起作用      | Chromium 在 `@scope` 中会忽略它。请改用 `--scrollbar-thumb-hover`。                      |
 
 ## 许可

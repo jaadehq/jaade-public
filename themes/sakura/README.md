@@ -4,7 +4,7 @@ Pastel pink and lavender, bubbly rounded panels and a falling-petal wallpaper.
 
 A window wallpaper (`wallpaper.svg`, `wallpaperTint`), sticker-style pill buttons that press down, a ♡ on the active tab, stitched group boxes and three bundled fonts (M PLUS Rounded 1c, Mochiy Pop One, JetBrains Mono).
 
-The wallpaper needs a Jaade version with window wallpapers (newer than 0.48.0); older versions
+The wallpaper needs Jaade 0.48.1 or later; older versions
 load the theme without it. Settings → Appearance → **Window wallpaper** can swap it for your own
 image or video, change the pane opacity and blur, or turn it off for this theme.
 

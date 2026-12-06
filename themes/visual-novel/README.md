@@ -4,7 +4,7 @@ Translucent navy text boxes over a summer rooftop sky.
 
 A window wallpaper with see-through panes, the chat composer styled as a visual-novel dialog box (a name tag and a ▼ marker drawn with `::before`/`::after`), menus like story choices, serif chat text, and bundled Zen Maru Gothic, Shippori Mincho and Source Code Pro.
 
-The wallpaper needs a Jaade version with window wallpapers (newer than 0.48.0); older versions
+The wallpaper needs Jaade 0.48.1 or later; older versions
 load the theme without it. Settings → Appearance → **Window wallpaper** can swap it for your own
 image or video, change the pane opacity and blur, or turn it off for this theme.
 

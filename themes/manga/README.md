@@ -4,7 +4,7 @@ Black ink on paper, like a manga page.
 
 A window wallpaper (speed lines and screentone), dotted screentone fills, speech-bubble tooltips with a tail that follows `data-side`, comic-panel dialogs with hard shadows, and bundled Comic Neue, Bangers and IBM Plex Mono.
 
-The wallpaper needs a Jaade version with window wallpapers (newer than 0.48.0); older versions
+The wallpaper needs Jaade 0.48.1 or later; older versions
 load the theme without it. Settings → Appearance → **Window wallpaper** can swap it for your own
 image or video, change the pane opacity and blur, or turn it off for this theme.
 

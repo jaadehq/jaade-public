@@ -4,7 +4,7 @@ A rainy cyber city at night: indigo panels with magenta and cyan neon.
 
 A window wallpaper (a skyline in the rain), HUD bracket corners on dialogs drawn with gradients, clipped-corner buttons, glowing tabs and menus, and bundled Rajdhani, Orbitron and Share Tech Mono.
 
-The wallpaper needs a Jaade version with window wallpapers (newer than 0.48.0); older versions
+The wallpaper needs Jaade 0.48.1 or later; older versions
 load the theme without it. Settings → Appearance → **Window wallpaper** can swap it for your own
 image or video, change the pane opacity and blur, or turn it off for this theme.
 

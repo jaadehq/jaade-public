@@ -1,7 +1,7 @@
 # Example Jaade themes
 
 Third-party themes for [Jaade](https://jaade.app) 0.47.1 or later (the window wallpapers of the
-last four need a newer version; older ones load those themes without the picture). Each one
+last four need 0.48.1 or later; older ones load those themes without the picture). Each one
 shows off a different part of what a theme can do; copy the closest one to start your own. The
 authoring guide is [docs/themes.md](../docs/themes.md) ([简体中文](../docs/themes.zh-CN.md)).
 

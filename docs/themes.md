@@ -70,23 +70,23 @@ two folders share a name, the shallower one wins and the other is listed as an e
 
 ## `theme.json`
 
-| Field                              | Required | Meaning                                                                                                                                                                                                                                |
-| ---------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `name`                             | yes      | Display name (≤ 64 characters).                                                                                                                                                                                                        |
-| `base`                             | yes      | `"light"` or `"dark"`: the base the app's own tokens start from. Anything you don't set comes from it.                                                                                                                                 |
-| `description`, `author`, `version` |          | Shown as the tile's tooltip (≤ 200 characters each).                                                                                                                                                                                   |
-| `homepage`                         |          | An `http(s)` URL.                                                                                                                                                                                                                      |
-| `accent`                           |          | `green`, `pine`, `default`, `orange`, `yellow`, `blue`, `pink` or `purple`. Used where the app reads the accent id. Set `--accent` in `theme.css` for the exact color. Default `default`.                                              |
-| `lockAccent`                       |          | Default `true`: the theme owns the accent, so the user's accent pickers are disabled. Set it to `false` to let the user's accent apply; `accent` is then only the `auto` default. Don't set `--accent` in that case.                   |
-| `codeFont`                         |          | CSS `font-family` list for the editor and terminal. Applies while **Use theme fonts in editor and terminal** is on.                                                                                                                    |
-| `fonts`                            |          | `[{ "family", "src", "weight"?, "style"? }]`, up to 16 bundled faces. `src` is relative to the folder. Jaade writes the `@font-face` rules for you; don't put `@font-face` in `theme.css`.                                             |
-| `windowBackground`                 |          | `#hex` color a new window shows before the page loads, so it doesn't flash.                                                                                                                                                            |
-| `swatch`                           |          | `["#ground", "#signature"]`: the dot in the sidebar theme menu.                                                                                                                                                                        |
-| `terminal`                         |          | "Match app" terminal colors: a built-in preset id (see below) or a full palette of `background`, `foreground`, `cursor`, `selectionBackground`, `selectionForeground` and the 16 ANSI colors (`black` … `brightWhite`), all `#hex`.    |
-| `editor.surface`                   |          | Code editor colors. All seven are required: `bg`, `fg`, `muted` (line numbers), `border`, `widgetBg`, `selection`, `lineHighlight`, each `#rrggbb` or `#rrggbbaa`. Without `editor` the editor uses the default light or dark theme.   |
-| `editor.syntax`                    |          | Overrides for the syntax palette of `base`, each `#rrggbb` (see below). Keys you leave out keep the default.                                                                                                                           |
-| `wallpaper`                        |          | Window wallpaper: a relative path to a `.png`, `.jpg`, `.jpeg`, `.webp`, `.svg` or `.gif` in the folder. It shows behind the whole window and the panes turn see-through (see [Wallpaper](#wallpaper)). Needs Jaade newer than 0.48.0. |
-| `wallpaperTint`                    |          | Pane opacity over the wallpaper, 40–95 (percent). Default 80. Higher keeps text easier to read over busy art.                                                                                                                          |
+| Field                              | Required | Meaning                                                                                                                                                                                                                              |
+| ---------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `name`                             | yes      | Display name (≤ 64 characters).                                                                                                                                                                                                      |
+| `base`                             | yes      | `"light"` or `"dark"`: the base the app's own tokens start from. Anything you don't set comes from it.                                                                                                                               |
+| `description`, `author`, `version` |          | Shown as the tile's tooltip (≤ 200 characters each).                                                                                                                                                                                 |
+| `homepage`                         |          | An `http(s)` URL.                                                                                                                                                                                                                    |
+| `accent`                           |          | `green`, `pine`, `default`, `orange`, `yellow`, `blue`, `pink` or `purple`. Used where the app reads the accent id. Set `--accent` in `theme.css` for the exact color. Default `default`.                                            |
+| `lockAccent`                       |          | Default `true`: the theme owns the accent, so the user's accent pickers are disabled. Set it to `false` to let the user's accent apply; `accent` is then only the `auto` default. Don't set `--accent` in that case.                 |
+| `codeFont`                         |          | CSS `font-family` list for the editor and terminal. Applies while **Use theme fonts in editor and terminal** is on.                                                                                                                  |
+| `fonts`                            |          | `[{ "family", "src", "weight"?, "style"? }]`, up to 16 bundled faces. `src` is relative to the folder. Jaade writes the `@font-face` rules for you; don't put `@font-face` in `theme.css`.                                           |
+| `windowBackground`                 |          | `#hex` color a new window shows before the page loads, so it doesn't flash.                                                                                                                                                          |
+| `swatch`                           |          | `["#ground", "#signature"]`: the dot in the sidebar theme menu.                                                                                                                                                                      |
+| `terminal`                         |          | "Match app" terminal colors: a built-in preset id (see below) or a full palette of `background`, `foreground`, `cursor`, `selectionBackground`, `selectionForeground` and the 16 ANSI colors (`black` … `brightWhite`), all `#hex`.  |
+| `editor.surface`                   |          | Code editor colors. All seven are required: `bg`, `fg`, `muted` (line numbers), `border`, `widgetBg`, `selection`, `lineHighlight`, each `#rrggbb` or `#rrggbbaa`. Without `editor` the editor uses the default light or dark theme. |
+| `editor.syntax`                    |          | Overrides for the syntax palette of `base`, each `#rrggbb` (see below). Keys you leave out keep the default.                                                                                                                         |
+| `wallpaper`                        |          | Window wallpaper: a relative path to a `.png`, `.jpg`, `.jpeg`, `.webp`, `.svg` or `.gif` in the folder. It shows behind the whole window and the panes turn see-through (see [Wallpaper](#wallpaper)). Needs Jaade 0.48.1 or later. |
+| `wallpaperTint`                    |          | Pane opacity over the wallpaper, 40–95 (percent). Default 80. Higher keeps text easier to read over busy art.                                                                                                                        |
 
 **Terminal presets:** `default-dark`, `default-light`, `linen`, `dracula`, `gruvbox-dark`,
 `nord`, `monokai`, `tokyo-night`, `one-dark`, `catppuccin-mocha`, `ghostty`, `solarized-dark`,
@@ -232,7 +232,7 @@ system. `.woff2` is the smallest format.
 
 Chromium never matches `:hover` or `:active` on scrollbar parts inside `@scope`, so a
 `::-webkit-scrollbar-thumb:hover` rule in `theme.css` does nothing. Set these tokens on
-`:scope` instead; the app's own scrollbar rules read them (Jaade newer than 0.48.0):
+`:scope` instead; the app's own scrollbar rules read them (Jaade 0.48.1 or later):
 
 | Token                                                  | Default                                                                   |
 | ------------------------------------------------------ | ------------------------------------------------------------------------- |
@@ -252,8 +252,8 @@ Chromium never matches `:hover` or `:active` on scrollbar parts inside `@scope`,
 
 ## Wallpaper
 
-Set `wallpaper` in `theme.json` to draw a picture behind the whole main window (Jaade newer
-than 0.48.0; older versions load the theme without it):
+Set `wallpaper` in `theme.json` to draw a picture behind the whole main window (Jaade 0.48.1
+or later; older versions load the theme without it):
 
 ```json
 "wallpaper": "wallpaper.svg",
@@ -308,17 +308,17 @@ Include a README with a screenshot, and a `LICENSE` for your CSS and art. Set `h
 
 ## Troubleshooting
 
-| Symptom                                       | Cause                                                                                                   |
-| --------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Theme missing from the list                   | `theme.json` is more than one folder deep, or the folder name has uppercase letters or other symbols.   |
-| Listed under "could not be loaded"            | The reason names the bad field: fix it and save.                                                        |
-| Theme appears but none of `theme.css` applies | Unbalanced braces, brackets or parentheses. Jaade skips the whole file.                                 |
-| Some rules do nothing                         | They target `:root`, `html`, `body` or `[data-theme]`. Use `:scope` and plain class selectors.          |
-| A font or image doesn't load                  | Path is outside the folder, has an unsupported extension, or is a remote URL.                           |
-| The accent picker is disabled                 | `lockAccent` is `true` (the default). Set it to `false` and remove `--accent` from `theme.css`.         |
-| Editor or terminal keep the default font      | **Use theme fonts in editor and terminal** is off, or `codeFont` is not set.                            |
-| No wallpaper behind the window                | Jaade is 0.48.0 or older, the user picked None under **Window wallpaper**, or the image failed to load. |
-| A scrollbar `:hover` rule does nothing        | Chromium ignores it inside `@scope`. Set `--scrollbar-thumb-hover` instead.                             |
+| Symptom                                       | Cause                                                                                                     |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Theme missing from the list                   | `theme.json` is more than one folder deep, or the folder name has uppercase letters or other symbols.     |
+| Listed under "could not be loaded"            | The reason names the bad field: fix it and save.                                                          |
+| Theme appears but none of `theme.css` applies | Unbalanced braces, brackets or parentheses. Jaade skips the whole file.                                   |
+| Some rules do nothing                         | They target `:root`, `html`, `body` or `[data-theme]`. Use `:scope` and plain class selectors.            |
+| A font or image doesn't load                  | Path is outside the folder, has an unsupported extension, or is a remote URL.                             |
+| The accent picker is disabled                 | `lockAccent` is `true` (the default). Set it to `false` and remove `--accent` from `theme.css`.           |
+| Editor or terminal keep the default font      | **Use theme fonts in editor and terminal** is off, or `codeFont` is not set.                              |
+| No wallpaper behind the window                | Jaade is older than 0.48.1, the user picked None under **Window wallpaper**, or the image failed to load. |
+| A scrollbar `:hover` rule does nothing        | Chromium ignores it inside `@scope`. Set `--scrollbar-thumb-hover` instead.                               |
 
 ## Licensing
 
